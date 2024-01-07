@@ -1,3 +1,5 @@
+https://github.com/dalton-baker/DepRegAttributes/blob/a3c0d791276ae53b27d34ab6f95a10c1f21a12da/README.md?plain=1#L6C20-L6C20
+
 ### Version 7.0.7 (Active Dev)
  - Refactoring for readability and efficiency
  - Fixing analyzer bug, `int` and `string` generic arguments were not being recognized
