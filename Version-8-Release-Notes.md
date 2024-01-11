@@ -1,4 +1,4 @@
-# Version 8.0.0
+## Version 8.0.0
 ### Updates
  - Targeting .NET Standard 2.0.
  - Adding `Key` and `Tag` properties to all register attributes.
