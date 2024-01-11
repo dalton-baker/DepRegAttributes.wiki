@@ -1,4 +1,4 @@
-***Note: Version 3.1.* exists as a version that targets the lowest possible dependencies before keyed services were added.***
+***Note: Version 3.1.0 exists as a version that targets the lowest possible dependencies before keyed services were added.***
 
 ## Version 3.1.0
 ### Updates
