@@ -1,3 +1,5 @@
+***All version 7's are now deprecated!!***
+
 ## Version 7.0.7
  - Refactoring for readability and efficiency
  - Fixing analyzer bug, `int` and `string` generic arguments were not being recognized
