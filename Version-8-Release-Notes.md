@@ -1,6 +1,5 @@
-## Version 8
-### Version 8.0.0
-#### Updates
+## Version 8.0.0
+### Updates
  - Targeting .NET Standard 2.0.
  - Adding `Key` and `Tag` properties to all register attributes.
  - The dependency `Microsoft.Extensions.DependencyInjection.Abstractions` has been upgraded to version 8.0.0.
@@ -11,7 +10,7 @@
 	- Errors when a service type is incompatible with the class you are trying to use it with.
 	- Error when a class is invalid (i.e. abstract, static, no public constructors).
 	- Warnings when a Key or Tag has a value that will result in a reference comparison.
-#### Breaking Changes
+### Breaking Changes
  - Tags have been dramatically altered.
 	- These are no longer a constructor argument, instead they are a property.
 	- Only one is allowed per attribute, previously it was unlimmited.
