@@ -165,7 +165,7 @@ public class ExampleService<T>
 }
 ```
 
-Unbound generics do not automatically register matching interface types, so you will have to do it manually:
+Unbound generics do not automatically register with matching interfaces, so you need to specify them explicitly:
 ```c#
 [RegisterTransient(typeof(IExampleService<>))]
 public class ExampleService<T> : IExampleService<T>
@@ -175,4 +175,5 @@ public class ExampleService<T> : IExampleService<T>
 }
 ```
 *Note: You must use `typeof()` arguments when doing this, you cannot pass an unbound generic as a generic argument.*
+
 *Note 2: There is no analyzer support for unbound generics, failures will only appear at runtime.*
