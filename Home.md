@@ -174,6 +174,5 @@ public class ExampleService<T> : IExampleService<T>
     //serviceCollection.AddTransient(typeof(IExampleService<>), typeof(ExampleService<>));
 }
 ```
-*Note: You must use `typeof()` arguments when doing this, you cannot pass an unbound generic as a generic argument.*
-
+*Note: You must use `typeof()` arguments when doing this, you cannot pass an unbound generic as a generic argument.*  
 *Note 2: There is no analyzer support for unbound generics, failures will only appear at runtime.*
